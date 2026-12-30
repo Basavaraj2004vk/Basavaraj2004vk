@@ -1,4 +1,4 @@
-# Hi, I'm Basavaraj
+# Hi, I'm Basavaraj K
 
 I'm a final-year B.Tech Computer Science and Engineering student at St. Peter's Engineering College in Hyderabad. I'm a beginner interested in building practical software and learning through projects.
 
@@ -16,4 +16,4 @@ The Structra.ai fork also uses React, TypeScript, Python and other tools; its up
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/k-basava-9591063a9/)
+[LinkedIn](https://www.linkedin.com/in/basavaraj-k-9591063a9/)
