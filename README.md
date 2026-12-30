@@ -7,7 +7,7 @@ I'm available for immediate internships and open to relocation across India. I'm
 ## Projects
 
 - [Study Desk / Student Task Manager](https://github.com/Basavaraj2004vk/student-task-manager) — a browser-based task board using HTML, CSS, JavaScript and local storage.
-- [Structra.ai](https://github.com/Basavaraj2004vk/structra.ai) — a fork of [Anish3711/structra.ai](https://github.com/Anish3711/structra.ai), a collaborative construction-planning prototype. See the repository for attribution and setup limitations.
+- [Structra.ai](https://github.com/Basavaraj2004vk/structra.ai) — a fork of [Anish3711/structra.ai](https://github.com/Anish3711/structra.ai), a collaborative construction-planning prototype. See the repository for attribution and setup limitations. My role: testing.
 ## Technologies in my repositories
 
 ![HTML](https://img.shields.io/badge/HTML-5-orange?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-3-blue?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript&logoColor=black)
